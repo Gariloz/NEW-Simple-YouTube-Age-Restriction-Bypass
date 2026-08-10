@@ -1,4 +1,4 @@
-# Simple YouTube Age Restriction Bypass (Fixed Scroll Edition)
+# NEW Simple YouTube Age Restriction Bypass
 
 <div align="center">
     <img height="80" src="https://github.com/zerodytrash/Simple-YouTube-Age-Restriction-Bypass/raw/main/src/extension/icon/icon_128.png"></img>
