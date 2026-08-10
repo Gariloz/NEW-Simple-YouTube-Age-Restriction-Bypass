@@ -2,7 +2,7 @@
 
 <div align="center">
     <img height="80" src="https://github.com/zerodytrash/Simple-YouTube-Age-Restriction-Bypass/raw/main/src/extension/icon/icon_128.png"></img>
-    <h1>Simple YouTube Age Restriction Bypass</h1>
+    <h1>NEW Simple YouTube Age Restriction Bypass</h1>
     <p><strong>Fixed Scroll Edition</strong> — A fork fixing infinite scroll and comment loading issues</p>
     <br>
     <a href="https://github.com/zerodytrash/Simple-YouTube-Age-Restriction-Bypass" target="_blank">
