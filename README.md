@@ -53,7 +53,7 @@ The script no longer conflicts with strict filtering rules from uBlock Origin / 
    - [Tampermonkey](https://www.tampermonkey.net/) (Chrome, Firefox, Edge, Opera)
    - [Violentmonkey](https://violentmonkey.github.io/) (Alternative)
 2. Download and install the fixed script:
-   👉 **[Simple-YouTube-Age-Restriction-Bypass.user.js](./Simple-YouTube-Age-Restriction-Bypass.user.js)**
+   👉 **[Simple-YouTube-Age-Restriction-Bypass.user.js](./NEW-Simple-YouTube-Age-Restriction-Bypass-(Fixed%20Scroll)-2.5.11.1-fix.user.js)**
 
 ### Usage
 No further actions are required. All age-restricted videos (18+) will be automatically unlocked when opened. **Make sure to hard-reload the YouTube tab (Ctrl+F5) after installation.**
